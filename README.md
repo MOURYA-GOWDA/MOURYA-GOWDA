@@ -1,5 +1,5 @@
 ## Hi there 👋
-I’m MOurya 👋
+I’m Mourya 👋
 BTech student specializing in Cybersecurity. I’m building my skills step by step and looking for internship opportunities in cybersecurity.
 🔍 What I’m Learning
 • Networking fundamentals
